@@ -1,0 +1,10 @@
+{
+  "name": "@moment/solid-electrolytes",
+  "version": "0.1.0",
+  "citations": [
+    {
+      "key": "banerjee2020",
+      "doi": "not-a-doi"
+    }
+  ]
+}
