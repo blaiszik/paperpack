@@ -1,0 +1,29 @@
+{
+  "name": "paperpack",
+  "version": "0.1.0",
+  "description": "A package manager for academic citations",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "citations",
+    "bibtex",
+    "academic",
+    "bibliography",
+    "doi"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}

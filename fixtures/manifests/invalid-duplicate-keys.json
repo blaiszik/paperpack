@@ -1,0 +1,8 @@
+{
+  "name": "@moment/solid-electrolytes",
+  "version": "0.1.0",
+  "citations": [
+    { "key": "banerjee2020", "doi": "10.1021/acs.chemmater.9b04449" },
+    { "key": "banerjee2020", "doi": "10.1038/s41586-020-2649-2" }
+  ]
+}

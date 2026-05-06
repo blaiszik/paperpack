@@ -1,0 +1,34 @@
+{
+  "name": "@moment/lithium-batteries",
+  "version": "1.4.2-beta.1",
+  "description": "Foundational citations for lithium-ion battery research.",
+  "license": "CC-BY-4.0",
+  "keywords": ["batteries", "lithium-ion", "electrochemistry"],
+  "homepage": "https://example.org/packs/lithium-batteries",
+  "authors": [
+    "Aisha Patel",
+    {
+      "name": "Ben Blaiszik",
+      "email": "ben@example.org",
+      "orcid": "0000-0001-5934-7525"
+    }
+  ],
+  "citations": [
+    {
+      "key": "goodenough1980",
+      "doi": "10.1016/0025-5408(80)90012-4",
+      "title": "Li_xCoO_2 (0<x<-1): A new cathode material for batteries of high energy density",
+      "year": 1980
+    },
+    {
+      "key": "tarascon2001",
+      "doi": "10.1038/35104644",
+      "title": "Issues and challenges facing rechargeable lithium batteries",
+      "year": 2001,
+      "url": "https://www.nature.com/articles/35104644"
+    }
+  ],
+  "dependencies": {
+    "@moment/electrochemistry-core": "^0.3.0"
+  }
+}
